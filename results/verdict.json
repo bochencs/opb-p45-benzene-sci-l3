@@ -1,0 +1,13 @@
+{
+  "valid": true,
+  "level": "A",
+  "milestone": "L3",
+  "score": 56.8741,
+  "energy": -231.4785452020555,
+  "ec_mEh": -756.7260710555104,
+  "ndet": 1000000,
+  "records_version": "82bc51408edb",
+  "message": "valid; E = -231.4785452021 Eh, Ec = -756.726071 mEh with 1000000 determinants (3.018e+08 connected pairs, work 5.473e+08); 32.2 s; using built-in records",
+  "pairs": 301832832.0,
+  "work": 547272853.0
+}

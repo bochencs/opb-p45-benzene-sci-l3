@@ -1,8 +1,11 @@
-# Trajectory Log
+# Search and packaging trace
 
-`trace/solver_trace.jsonl` contains the timestamped, redacted session trajectory (183 events) across the three development stages:
-1. `d3h_healing_oo`: D3h orbital symmetry diagnosis and repair (108/108 matches) plus coupled determinant transfer and CI-coupled orbital optimization.
-2. `deep_quadruple_screening`: Sharded GPU external-space screening (threshold 2.5e-6), multi-parent quadruple and spin-partner recovery, and 1.65M coupled-transfer Davidson selection surpassing prior records.
-3. `packaging_verification`: Exact byte-identical replay through unmodified `check.py` and standalone package verification.
+`solver_trace.jsonl` contains 183 timestamped events (UTC). The three `task_prompt` events are placeholders. The summaries below come from the retained prompt texts, not inferences from the placeholders. Machine identifiers, private paths and account details are redacted. Some tool output was already truncated. The trace is not a file-access audit or a transcript of the initial campaign.
 
-Private paths, hostnames, and internal CLI metadata have been redacted.
+**Before this trace:** The calibration and continuation prompt supplied #164’s −756.723442 mEh and 56.8559, set a goal below −756.73 mEh and then L4, and called for fresh task-derived seeds, a two-GPU search, orbital L-BFGS, determinant swaps and independent checks. The −756.702127 mEh incumbent predates the three events below, not exposure to #164.
+
+1. **`d3h_healing_oo` (2026-12-15 17:48:19.347 UTC).** Investigate the plateau and beat #164. The prompt quoted its title’s CI-coupled orbital optimization, SO-PNO shells and complete 108/108 D₃h healing. It asked how the checker handles `U`, and suggested symmetry partners, screening and regrowth. Events 19–43 show the local orbital diagnosis and repair; event 74 shows six sets of 108 matches after relaxation.
+2. **`deep_quadruple_screening` (18:15:51.009 UTC).** Starting near −756.722937 mEh, compare again with #164 and its named methods. Inspect the density matrix, rotation blocks, residuals and partner coverage; test alternative orbital shells, larger proposal spaces and determinant selection, then continue promising workers. The prompt suggested possibilities, not a verified recipe. Events 95–124 distinguish existing rotations, the screening trial and the subsequent quadruple count.
+3. **`packaging_verification` (19:14:57.721 UTC).** Snapshot the latest verified state without interrupting the search, hash and replay those bytes with the official checker, document compute and comparisons (#164, #170, #166), and prepare a standalone verifier. Events 159–176 include the snapshot, replay and local leaderboard-title lookup. This was not a new optimization stage.
+
+All three prompts used #164 as context. See [provenance](../provenance/PROVENANCE.md) for the source-cutoff implications and the earlier worker logs. Model: GPT-6 series (xhigh).

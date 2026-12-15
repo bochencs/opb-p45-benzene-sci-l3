@@ -1,0 +1,750 @@
+Milestone excerpts. Labels, UTC queue times and omission notices are editorial.
+Source lines are verbatim; line numbers are one-based. Verifier lines are grouped
+with their queue IDs, not sorted by completion. Worker seconds reset on restart.
+
+=== Preflight and independent starts ===
+[preflight.log:1]
+geometry.xyz 9798b19c5744fc530c869fc6dca8431a04a4140da82d5dbaab5c82463e9d3ce2
+[preflight.log:2]
+h1.npy 3e84e198a0f16f700696f0b5db225f00a3ad686e560008a5741785d5d5a3face
+[preflight.log:3]
+eri_s8.npy 37aac973fc90c81625dc1efc5134ce001650170f673fa5ebe8cccb0c444eb97a
+[preflight.log:4]
+mo_coeff.npy f25d642cb4d671c54fa7aecb613d2b2923e1f5218ae5501eda579d76c39a1ba3
+[preflight.log:5]
+ovlp.npy 3065ad6b9034faf154270e7c0077287d92e4f7e1e19cd8edd4a5a2d6e239a9ef
+[preflight.log:6]
+mo_energy.npy 0f53b2d529bf2229169a6dbe7d1be10be1840f102c8fd9e7dccba99657f8a8b8
+[preflight.log:7]
+{"valid": true, "level": "A", "milestone": "L0", "score": 0.0, "energy": -230.72181914255873, "ec_mEh": -1.1558739743122715e-05, "ndet": 1, "records_version": "82bc51408edb", "message": "valid; E = -230.7218191426 Eh, Ec = -0.000012 mEh with 1 determinants (0 connected pairs, work 0); 4.8 s; using built-in records", "pairs": 0.0, "work": 0.0}
+[preflight.log:8]
+{"valid": true, "level": "A", "milestone": "L0", "score": 0.0, "energy": -230.73017958861183, "ec_mEh": -8.36045761184323, "ndet": 2, "records_version": "82bc51408edb", "message": "valid; E = -230.7301795886 Eh, Ec = -8.360458 mEh with 2 determinants (1 connected pairs, work 1); 4.5 s; using built-in records", "pairs": 1.0, "work": 1.0}
+[4.log:1]
+2.01s localize 15 37 -6.352911518117649
+[4.log:11]
+6.32s graph 1 pairs 0
+[4.log:12]
+6.32s n 1 Ec -0.000011559223 mEh Davidson 1 res 0.00e+00
+[4.log:13]
+6.45s external 267103 threshold 0.00015
+[4.log:15]
+6.53s residual error 0.0
+[4.log:17]
+6.54s graph 12000 pairs 1333449
+[5.log:1]
+2.06s localize 15 43 -6.3529115180802975
+[5.log:11]
+5.99s graph 1 pairs 0
+[5.log:12]
+6.00s n 1 Ec -0.000011558569 mEh Davidson 1 res 0.00e+00
+[5.log:13]
+6.26s external 280913 threshold 0.00015
+[5.log:15]
+6.39s residual error 0.0
+[5.log:17]
+6.43s graph 12000 pairs 1346222
+
+=== 2026-12-15T08:49:03.630830223Z ===
+[5.log:18]
+6.47s n 12000 Ec -601.741204532160 mEh Davidson 16 res 3.85e-10
+[5.log:19]
+6.52s queued 1797324543630830223-5 -601.7412045321596
+[verify.log:1]
+queue/1797324543630830223-5 {'worker': 5, 'estimate': -601.7412045321596} {'valid': True, 'level': 'A', 'milestone': 'L0', 'score': 0.0, 'energy': -231.32356033553327, 'ec_mEh': -601.7412045332833, 'ndet': 12000, 'records_version': '82bc51408edb', 'message': 'valid; E = -231.3235603355 Eh, Ec = -601.741205 mEh with 12000 determinants (1.346e+06 connected pairs, work 3.093e+06); 6.4 s; using built-in records', 'pairs': 1346222.0, 'work': 3093472.0}
+
+=== 2026-12-15T08:49:03.728890663Z ===
+[4.log:18]
+6.57s n 12000 Ec -607.260077040352 mEh Davidson 16 res 2.93e-10
+[4.log:19]
+6.61s queued 1797324543728890663-4 -607.2600770403519
+[verify.log:2]
+queue/1797324543728890663-4 {'worker': 4, 'estimate': -607.2600770403519} {'valid': True, 'level': 'A', 'milestone': 'L0', 'score': 0.0, 'energy': -231.32907920803936, 'ec_mEh': -607.2600770393706, 'ndet': 12000, 'records_version': '82bc51408edb', 'message': 'valid; E = -231.3290792080 Eh, Ec = -607.260077 mEh with 12000 determinants (1.333e+06 connected pairs, work 3.141e+06); 5.4 s; using built-in records', 'pairs': 1333449.0, 'work': 3140816.0}
+
+=== 2026-12-15T08:49:04.837595795Z ===
+[5.log:74]
+7.68s OO 13 step 0.4 gain 0.004226989 mEh ov norm 0.041038254493442484
+[5.log:75]
+7.73s queued 1797324544837595795-5 -678.5187655219156
+[verify.log:3]
+queue/1797324544837595795-5 {'worker': 5, 'estimate': -678.5187655219156} {'valid': True, 'level': 'A', 'milestone': 'L0', 'score': 0.0, 'energy': -231.40033789652216, 'ec_mEh': -678.5187655221705, 'ndet': 50000, 'records_version': '82bc51408edb', 'message': 'valid; E = -231.4003378965 Eh, Ec = -678.518766 mEh with 50000 determinants (9.864e+06 connected pairs, work 2.012e+07); 6.9 s; using built-in records', 'pairs': 9864154.0, 'work': 20123890.0}
+
+=== 2026-12-15T08:49:04.884861443Z ===
+[4.log:76]
+7.73s OO 13 step 0.4 gain 0.006095571 mEh ov norm 0.027284106906042785
+[4.log:77]
+7.77s queued 1797324544884861443-4 -677.5987505136175
+[verify.log:4]
+queue/1797324544884861443-4 {'worker': 4, 'estimate': -677.5987505136175} {'valid': True, 'level': 'A', 'milestone': 'L0', 'score': 0.0, 'energy': -231.3994178815128, 'ec_mEh': -677.5987505128, 'ndet': 50000, 'records_version': '82bc51408edb', 'message': 'valid; E = -231.3994178815 Eh, Ec = -677.598751 mEh with 50000 determinants (9.496e+06 connected pairs, work 1.969e+07); 7.1 s; using built-in records', 'pairs': 9495617.0, 'work': 19693322.0}
+
+=== 2026-12-15T08:49:07.055638461Z ===
+[4.log:135]
+9.90s OO 13 step 0.4 gain 0.01010285 mEh ov norm 0.03297478554367661
+[4.log:136]
+9.96s queued 1797324547055638461-4 -714.4791862072929
+[verify.log:5]
+queue/1797324547055638461-4 {'worker': 4, 'estimate': -714.4791862072929} {'valid': True, 'level': 'A', 'milestone': 'L0', 'score': 4.9431, 'energy': -231.43629831720773, 'ec_mEh': -714.4791862077398, 'ndet': 180000, 'records_version': '82bc51408edb', 'message': 'valid; E = -231.4362983172 Eh, Ec = -714.479186 mEh with 180000 determinants (3.76e+07 connected pairs, work 7.353e+07); 9.7 s; using built-in records', 'pairs': 37603992.0, 'work': 73526698.0}
+
+=== 2026-12-15T08:49:07.238074202Z ===
+[5.log:134]
+10.08s OO 13 step 0.4 gain 0.0101421 mEh ov norm 0.05224400688682371
+[5.log:135]
+10.15s queued 1797324547238074202-5 -716.2585226386785
+[verify.log:6]
+queue/1797324547238074202-5 {'worker': 5, 'estimate': -716.2585226386785} {'valid': True, 'level': 'A', 'milestone': 'L0', 'score': 5.3078, 'energy': -231.43807765363994, 'ec_mEh': -716.2585226399472, 'ndet': 180000, 'records_version': '82bc51408edb', 'message': 'valid; E = -231.4380776536 Eh, Ec = -716.258523 mEh with 180000 determinants (3.902e+07 connected pairs, work 7.541e+07); 10.6 s; using built-in records', 'pairs': 39015952.0, 'work': 75405500.0}
+
+=== 2026-12-15T08:49:12.380740554Z ===
+[4.log:195]
+15.22s OO 13 step 0.4 gain 0.005949863 mEh ov norm 0.03604845644770892
+[4.log:196]
+15.34s queued 1797324552380740554-4 -738.5985968467228
+[verify.log:7]
+queue/1797324552380740554-4 {'worker': 4, 'estimate': -738.5985968467228} {'valid': True, 'level': 'A', 'milestone': 'L0', 'score': 9.8869, 'energy': -231.46041772785085, 'ec_mEh': -738.5985968508635, 'ndet': 480000, 'records_version': '82bc51408edb', 'message': 'valid; E = -231.4604177279 Eh, Ec = -738.598597 mEh with 480000 determinants (1.147e+08 connected pairs, work 2.168e+08); 18.7 s; using built-in records', 'pairs': 114720836.0, 'work': 216805070.0}
+
+=== 2026-12-15T08:49:12.890750032Z ===
+[5.log:195]
+15.73s OO 13 step 0.4 gain 0.003494596 mEh ov norm 0.05565428974844195
+[5.log:196]
+15.83s queued 1797324552890750032-5 -739.9213615639563
+[verify.log:8]
+queue/1797324552890750032-5 {'worker': 5, 'estimate': -739.9213615639563} {'valid': True, 'level': 'A', 'milestone': 'L1', 'score': 10.7503, 'energy': -231.4617404925622, 'ec_mEh': -739.9213615622102, 'ndet': 479999, 'records_version': '82bc51408edb', 'message': 'valid; E = -231.4617404926 Eh, Ec = -739.921362 mEh with 479999 determinants (1.203e+08 connected pairs, work 2.251e+08); 19.4 s; using built-in records', 'pairs': 120335028.0, 'work': 225094860.0}
+
+=== 2026-12-15T08:49:25.092923378Z ===
+[4.log:256]
+27.93s OO 13 step 0.4 gain 0.00277457 mEh ov norm 0.03766082015413025
+[4.log:257]
+28.12s queued 1797324565092923378-4 -754.4580407170406
+[verify.log:9]
+queue/1797324565092923378-4 {'worker': 4, 'estimate': -754.4580407170406} {'valid': True, 'level': 'A', 'milestone': 'L3', 'score': 41.1693, 'energy': -231.47627717172207, 'ec_mEh': -754.4580407220849, 'ndet': 1000000, 'records_version': '82bc51408edb', 'message': 'valid; E = -231.4762771717 Eh, Ec = -754.458041 mEh with 1000000 determinants (2.634e+08 connected pairs, work 4.88e+08); 34.3 s; using built-in records', 'pairs': 263367732.0, 'work': 487979344.0}
+
+=== 2026-12-15T08:49:26.076317569Z ===
+[5.log:256]
+28.92s OO 13 step 0.4 gain 0.001376165 mEh ov norm 0.055206862600896675
+[5.log:257]
+29.10s queued 1797324566076317569-5 -755.3842164172992
+[verify.log:10]
+queue/1797324566076317569-5 {'worker': 5, 'estimate': -755.3842164172992} {'valid': True, 'level': 'A', 'milestone': 'L3', 'score': 47.5825, 'energy': -231.47720334741186, 'ec_mEh': -755.3842164118691, 'ndet': 1000000, 'records_version': '82bc51408edb', 'message': 'valid; E = -231.4772033474 Eh, Ec = -755.384216 mEh with 1000000 determinants (2.756e+08 connected pairs, work 5.061e+08); 30.6 s; using built-in records', 'pairs': 275642860.0, 'work': 506116822.0}
+
+=== 2026-12-15T08:49:58.326710100Z ===
+[4.log:363]
+61.17s OO 14 step 0.4 gain 0.0001854592 mEh ov norm 0.037789674783971695
+[4.log:364]
+61.41s queued 1797324598326710100-4 -755.3468045984735
+[verify.log:11]
+queue/1797324598326710100-4 {'worker': 4, 'estimate': -755.3468045984735} {'valid': True, 'level': 'A', 'milestone': 'L3', 'score': 47.3235, 'energy': -231.47716593559866, 'ec_mEh': -755.3468045986733, 'ndet': 1000000, 'records_version': '82bc51408edb', 'message': 'valid; E = -231.4771659356 Eh, Ec = -755.346805 mEh with 1000000 determinants (2.722e+08 connected pairs, work 5.025e+08); 31.3 s; using built-in records', 'pairs': 272163425.0, 'work': 502530928.0}
+
+=== 2026-12-15T08:49:59.359281187Z ===
+[5.log:361]
+62.20s OO 14 step 0.4 gain 5.574817e-05 mEh ov norm 0.05451803906942973
+[5.log:362]
+62.48s queued 1797324599359281187-5 -755.9850918033277
+[verify.log:12]
+queue/1797324599359281187-5 {'worker': 5, 'estimate': -755.9850918033277} {'valid': True, 'level': 'A', 'milestone': 'L3', 'score': 51.7432, 'energy': -231.47780422280363, 'ec_mEh': -755.9850918036375, 'ndet': 1000000, 'records_version': '82bc51408edb', 'message': 'valid; E = -231.4778042228 Eh, Ec = -755.985092 mEh with 1000000 determinants (2.818e+08 connected pairs, work 5.166e+08); 32.5 s; using built-in records', 'pairs': 281799538.0, 'work': 516631562.0}
+
+=== 2026-12-15T08:50:14.657604170Z ===
+[4.log:430]
+77.50s OO 14 step 0.4 gain 0.0007598881 mEh ov norm 0.03768074680148946
+[4.log:431]
+77.69s queued 1797324614657604170-4 -755.4345334214648
+[verify.log:13]
+queue/1797324614657604170-4 {'worker': 4, 'estimate': -755.4345334214648} {'valid': True, 'level': 'A', 'milestone': 'L3', 'score': 47.9309, 'energy': -231.47725366442705, 'ec_mEh': -755.4345334270636, 'ndet': 1000000, 'records_version': '82bc51408edb', 'message': 'valid; E = -231.4772536644 Eh, Ec = -755.434533 mEh with 1000000 determinants (2.801e+08 connected pairs, work 5.148e+08); 32.7 s; using built-in records', 'pairs': 280084975.0, 'work': 514758833.0}
+
+=== 2026-12-15T08:50:15.827788796Z ===
+[5.log:428]
+78.67s OO 14 step 0.4 gain 0.0001764557 mEh ov norm 0.05451103449524049
+[5.log:429]
+78.90s queued 1797324615827788796-5 -755.9852170028154
+[verify.log:14]
+queue/1797324615827788796-5 {'worker': 5, 'estimate': -755.9852170028154} {'valid': True, 'level': 'A', 'milestone': 'L3', 'score': 51.7441, 'energy': -231.4778043479948, 'ec_mEh': -755.9852169948158, 'ndet': 1000000, 'records_version': '82bc51408edb', 'message': 'valid; E = -231.4778043480 Eh, Ec = -755.985217 mEh with 1000000 determinants (2.86e+08 connected pairs, work 5.228e+08); 32.4 s; using built-in records', 'pairs': 286027478.0, 'work': 522834634.0}
+
+=== 2026-12-15T08:53:49.975297799Z ===
+[5.log:1208]
+292.82s OO 14 step 0.4 gain 3.526445e-05 mEh ov norm 0.054456797828909415
+[5.log:1209]
+293.01s queued 1797324829975297799-5 -756.2966881206071
+[verify.long.log:1]
+queue/1797324829975297799-5 {'worker': 5, 'estimate': -756.2966881206071} {'valid': True, 'level': 'A', 'milestone': 'L3', 'score': 53.9008, 'energy': -231.47811581912146, 'ec_mEh': -756.2966881214663, 'ndet': 999999, 'records_version': '82bc51408edb', 'message': 'valid; E = -231.4781158191 Eh, Ec = -756.296688 mEh with 999999 determinants (2.946e+08 connected pairs, work 5.36e+08); 42.5 s; using built-in records', 'pairs': 294635959.0, 'work': 536030973.0}
+
+=== 2026-12-15T08:53:51.231827627Z ===
+[4.log:1213]
+294.07s OO 14 step 0.4 gain 3.581796e-05 mEh ov norm 0.037613682047076095
+[4.log:1214]
+294.27s queued 1797324831231827627-4 -755.8668808542909
+[No matching verifier line in the retained logs.]
+
+=== Continuation reloads ===
+[verify.log:16]
+BrokenPipeError: [Errno 32] Broken pipe
+[4.long.log:1]
+2.11s graph 1000000 pairs 291086292
+[4.long.log:2]
+2.39s n 1000000 Ec -755.866880854290 mEh Davidson 1 res 6.49e-10
+[4.long.log:3]
+2.39s calibrated -755.8668808542905
+[5.long.log:1]
+2.41s graph 999999 pairs 294635959
+[5.long.log:2]
+2.75s n 999999 Ec -756.296688120608 mEh Davidson 1 res 8.30e-10
+[5.long.log:3]
+2.75s calibrated -756.2966881206075
+
+=== 2026-12-15T08:54:28.359769792Z ===
+[5.long.log:88]
+21.77s OO 14 step 0.4 gain 3.350058e-05 mEh ov norm 0.054428109934706585
+[5.long.log:89]
+22.35s queued 1797324868359769792-5 -756.3290431386031
+[verify.long.log:2]
+queue/1797324868359769792-5 {'worker': 5, 'estimate': -756.3290431386031} {'valid': True, 'level': 'A', 'milestone': 'L3', 'score': 54.1249, 'energy': -231.47814817412944, 'ec_mEh': -756.3290431294547, 'ndet': 999999, 'records_version': '82bc51408edb', 'message': 'valid; E = -231.4781481741 Eh, Ec = -756.329043 mEh with 999999 determinants (2.955e+08 connected pairs, work 5.374e+08); 33.3 s; using built-in records', 'pairs': 295458895.0, 'work': 537353173.0}
+
+=== 2026-12-15T09:53:24.768003258Z ===
+[5.long.log:14714]
+3558.15s OO 5 step 0.4 gain 1.703595e-07 mEh ov norm 0.05460836152428266
+[5.long.log:14715]
+3558.56s queued 1797328404768003258-5 -756.6624905267445
+[verify.long.log:351]
+queue/1797328404768003258-5 {'worker': 5, 'estimate': -756.6624905267445} {'valid': True, 'level': 'A', 'milestone': 'L3', 'score': 56.4338, 'energy': -231.478481621516, 'ec_mEh': -756.6624905160211, 'ndet': 999999, 'records_version': '82bc51408edb', 'message': 'valid; E = -231.4784816215 Eh, Ec = -756.662491 mEh with 999999 determinants (3e+08 connected pairs, work 5.44e+08); 28.1 s; using built-in records', 'pairs': 299962001.0, 'work': 543978789.0}
+
+=== 2026-12-15T10:39:35.786882880Z ===
+[5.long.log:25510]
+6329.27s OO 13 step 0.4 gain 1.943549e-07 mEh ov norm 0.054603032758365935
+[5.long.log:25511]
+6329.46s queued 1797331175786882880-5 -756.6641350280614
+[verify.long.log:202]
+queue/1797331175786882880-5 {'worker': 5, 'estimate': -756.6641350280614} {'valid': True, 'level': 'A', 'milestone': 'L3', 'score': 56.4452, 'energy': -231.4784832660319, 'ec_mEh': -756.6641350319117, 'ndet': 1000000, 'records_version': '82bc51408edb', 'message': 'valid; E = -231.4784832660 Eh, Ec = -756.664135 mEh with 1000000 determinants (3e+08 connected pairs, work 5.441e+08); 28.8 s; using built-in records', 'pairs': 300044638.0, 'work': 544124356.0}
+
+=== 2026-12-15T11:58:27.933481550Z ===
+[5.long.log:43326]
+11061.42s OO 0 step 0.16000000000000003 gain 5.462186e-09 mEh ov norm 0.05460420908670861
+[5.long.log:43327]
+11061.59s queued 1797335907933481550-5 -756.6647733262166
+[verify.long.log:441]
+queue/1797335907933481550-5 {'worker': 5, 'estimate': -756.6647733262166} {'valid': True, 'level': 'A', 'milestone': 'L3', 'score': 56.4496, 'energy': -231.47848390433293, 'ec_mEh': -756.6647733329432, 'ndet': 1000000, 'records_version': '82bc51408edb', 'message': 'valid; E = -231.4784839043 Eh, Ec = -756.664773 mEh with 1000000 determinants (3.001e+08 connected pairs, work 5.443e+08); 27.6 s; using built-in records', 'pairs': 300140959.0, 'work': 544274791.0}
+
+=== 2026-12-15T13:03:45.749613380Z ===
+[5.long.log:58315]
+14979.23s OO 0 step 0.16000000000000003 gain 3.361755e-09 mEh ov norm 0.05461165380007953
+[5.long.log:58316]
+14979.41s queued 1797339825749613380-5 -756.6668195705109
+[verify.long.log:513]
+queue/1797339825749613380-5 {'worker': 5, 'estimate': -756.6668195705109} {'valid': True, 'level': 'A', 'milestone': 'L3', 'score': 56.4638, 'energy': -231.47848595057272, 'ec_mEh': -756.6668195727289, 'ndet': 1000000, 'records_version': '82bc51408edb', 'message': 'valid; E = -231.4784859506 Eh, Ec = -756.666820 mEh with 1000000 determinants (3.001e+08 connected pairs, work 5.442e+08); 27.1 s; using built-in records', 'pairs': 300084121.0, 'work': 544165521.0}
+
+=== 2026-12-15T14:00:30.617095635Z ===
+[5.long.log:72271]
+18384.10s OO 0 step 0.16000000000000003 gain 4.110068e-08 mEh ov norm 0.05460318231150643
+[5.long.log:72272]
+18384.28s queued 1797343230617095635-5 -756.6755474973248
+[verify.long.log:644]
+queue/1797343230617095635-5 {'worker': 5, 'estimate': -756.6755474973248} {'valid': True, 'level': 'A', 'milestone': 'L3', 'score': 56.5242, 'energy': -231.4784946784926, 'ec_mEh': -756.6755474926197, 'ndet': 1000000, 'records_version': '82bc51408edb', 'message': 'valid; E = -231.4784946785 Eh, Ec = -756.675547 mEh with 1000000 determinants (3.001e+08 connected pairs, work 5.443e+08); 26.0 s; using built-in records', 'pairs': 300106690.0, 'work': 544265288.0}
+
+=== 2026-12-15T14:50:16.639192388Z ===
+[5.long.log:84090]
+21370.12s OO 0 step 0.16000000000000003 gain 6.186163e-10 mEh ov norm 0.05459187434549033
+[5.long.log:84091]
+21370.32s queued 1797346216639192388-5 -756.6778471928677
+[verify.long.log:805]
+queue/1797346216639192388-5 {'worker': 5, 'estimate': -756.6778471928677} {'valid': True, 'level': 'A', 'milestone': 'L3', 'score': 56.5401, 'energy': -231.47849697819115, 'ec_mEh': -756.6778471911562, 'ndet': 1000000, 'records_version': '82bc51408edb', 'message': 'valid; E = -231.4784969782 Eh, Ec = -756.677847 mEh with 1000000 determinants (3.002e+08 connected pairs, work 5.444e+08); 26.4 s; using built-in records', 'pairs': 300158064.0, 'work': 544382318.0}
+
+=== 2026-12-15T15:44:10.631505051Z ===
+[5.long.log:97579]
+24604.12s OO 0 step 0.16000000000000003 gain 5.07927e-10 mEh ov norm 0.054551813688788475
+[5.long.log:97580]
+24604.28s queued 1797349450631505051-5 -756.7013801011868
+[verify.long.log:875]
+queue/1797349450631505051-5 {'worker': 5, 'estimate': -756.7013801011868} {'valid': True, 'level': 'A', 'milestone': 'L3', 'score': 56.7031, 'energy': -231.4785205111024, 'ec_mEh': -756.7013801024132, 'ndet': 1000000, 'records_version': '82bc51408edb', 'message': 'valid; E = -231.4785205111 Eh, Ec = -756.701380 mEh with 1000000 determinants (3.004e+08 connected pairs, work 5.449e+08); 27.2 s; using built-in records', 'pairs': 300416979.0, 'work': 544855717.0}
+
+=== 2026-12-15T16:29:16.498847472Z ===
+[5.long.log:107951]
+27309.98s OO 0 step 0.16000000000000003 gain 3.015366e-10 mEh ov norm 0.05454773662696751
+[5.long.log:107952]
+27310.14s queued 1797352156498847472-5 -756.7017980372916
+[verify.long.log:976]
+queue/1797352156498847472-5 {'worker': 5, 'estimate': -756.7017980372916} {'valid': True, 'level': 'A', 'milestone': 'L3', 'score': 56.706, 'energy': -231.47852092903844, 'ec_mEh': -756.7017980384492, 'ndet': 999999, 'records_version': '82bc51408edb', 'message': 'valid; E = -231.4785209290 Eh, Ec = -756.701798 mEh with 999999 determinants (3.004e+08 connected pairs, work 5.449e+08); 26.6 s; using built-in records', 'pairs': 300415914.0, 'work': 544858190.0}
+
+=== 2026-12-15T17:42:44.058335058Z ===
+[5.long.log:124429]
+31717.54s OO 0 step 0.16000000000000003 gain 1.555422e-10 mEh ov norm 0.05454331536699479
+[5.long.log:124430]
+31717.70s queued 1797356564058335058-5 -756.7021266847966
+[verify.long.log:1139]
+queue/1797356564058335058-5 {'worker': 5, 'estimate': -756.7021266847966} {'valid': True, 'level': 'A', 'milestone': 'L3', 'score': 56.7083, 'energy': -231.47852125769373, 'ec_mEh': -756.7021266937388, 'ndet': 1000000, 'records_version': '82bc51408edb', 'message': 'valid; E = -231.4785212577 Eh, Ec = -756.702127 mEh with 1000000 determinants (3.005e+08 connected pairs, work 5.449e+08); 26.5 s; using built-in records', 'pairs': 300451334.0, 'work': 544942446.0}
+
+=== 2026-12-15T17:44:53.338873894Z ===
+[5.long.log:124918]
+31846.00s OO 0 step 0.16000000000000003 gain 3.319567e-10 mEh ov norm 0.054543347297525135
+[5.long.log:124919]
+31849.59s queued 1797356693338873894-5 -756.7021266861361
+[verify.long.log:1146]
+queue/1797356693338873894-5 {'worker': 5, 'estimate': -756.7021266861361} {'valid': True, 'level': 'A', 'milestone': 'L3', 'score': 56.7083, 'energy': -231.47852125767744, 'ec_mEh': -756.7021266774532, 'ndet': 1000000, 'records_version': '82bc51408edb', 'message': 'valid; E = -231.4785212577 Eh, Ec = -756.702127 mEh with 1000000 determinants (3.005e+08 connected pairs, work 5.449e+08); 26.4 s; using built-in records', 'pairs': 300451334.0, 'work': 544942446.0}
+
+=== 2026-12-15T17:53:18.002194376Z ===
+[5.long.log:126741]
+32351.48s n 1000000 Ec -756.702126686475 mEh Davidson 2 res 9.43e-10
+[5.long.log:126742]
+32351.88s queued 1797357198002194376-5 -756.7021266867304
+[verify.long.log:1158]
+queue/1797357198002194376-5 {'worker': 5, 'estimate': -756.7021266867304} {'valid': True, 'level': 'A', 'milestone': 'L3', 'score': 56.7083, 'energy': -231.47852125769185, 'ec_mEh': -756.702126691863, 'ndet': 1000000, 'records_version': '82bc51408edb', 'message': 'valid; E = -231.4785212577 Eh, Ec = -756.702127 mEh with 1000000 determinants (3.005e+08 connected pairs, work 5.449e+08); 26.1 s; using built-in records', 'pairs': 300451334.0, 'work': 544942446.0}
+[4.coupled.log:1]
+1.42s graph 1000000 pairs 300451334
+[4.coupled.log:3]
+1.76s frontier 0 -756.7021266847971
+[4.coupled.log:8]
+4.98s coupled 0 2853 delta -0.0004473110983838069
+
+=== 2026-12-15T17:54:38.440393379Z ===
+[4.coupled.log:113]
+23.56s OO 16 step 0.4 gain 1.176634e-07 mEh ov norm 0.054552133283950276
+[4.coupled.log:114]
+23.76s queued 1797357278440393379-4 -756.7032647434728
+[verify.long.log:1161]
+queue/1797357278440393379-4 {'worker': 4, 'estimate': -756.7032647434728} {'valid': True, 'level': 'A', 'milestone': 'L3', 'score': 56.7162, 'energy': -231.47852239574203, 'ec_mEh': -756.7032647420433, 'ndet': 1000000, 'records_version': '82bc51408edb', 'message': 'valid; E = -231.4785223957 Eh, Ec = -756.703265 mEh with 1000000 determinants (3.003e+08 connected pairs, work 5.447e+08); 26.4 s; using built-in records', 'pairs': 300263077.0, 'work': 544697871.0}
+
+=== 2026-12-15T17:55:05.817128005Z ===
+[4.coupled.log:230]
+50.93s n 1000000 Ec -756.703599816565 mEh Davidson 6 res 4.89e-11
+[4.coupled.log:231]
+51.15s queued 1797357305817128005-4 -756.703599816565
+[verify.long.log:1162]
+queue/1797357305817128005-4 {'worker': 4, 'estimate': -756.703599816565} {'valid': True, 'level': 'A', 'milestone': 'L3', 'score': 56.7185, 'energy': -231.4785227308209, 'ec_mEh': -756.7035998209235, 'ndet': 1000000, 'records_version': '82bc51408edb', 'message': 'valid; E = -231.4785227308 Eh, Ec = -756.703600 mEh with 1000000 determinants (3.003e+08 connected pairs, work 5.447e+08); 28.7 s; using built-in records', 'pairs': 300262725.0, 'work': 544708220.0}
+
+=== 2026-12-15T17:55:31.155263725Z ===
+[4.coupled.log:353]
+76.18s OO 13 step 0.4 gain 1.78075e-07 mEh ov norm 0.05454487512711603
+[4.coupled.log:354]
+77.00s queued 1797357331155263725-4 -756.703779133269
+[verify.long.log:1163]
+queue/1797357331155263725-4 {'worker': 4, 'estimate': -756.703779133269} {'valid': True, 'level': 'A', 'milestone': 'L3', 'score': 56.7197, 'energy': -231.47852291013868, 'ec_mEh': -756.7037791386895, 'ndet': 1000000, 'records_version': '82bc51408edb', 'message': 'valid; E = -231.4785229101 Eh, Ec = -756.703779 mEh with 1000000 determinants (3.004e+08 connected pairs, work 5.449e+08); 27.5 s; using built-in records', 'pairs': 300365455.0, 'work': 544878143.0}
+
+=== 2026-12-15T17:55:58.407579106Z ===
+[4.coupled.log:463]
+103.52s n 1000000 Ec -756.703889096152 mEh Davidson 5 res 8.52e-11
+[4.coupled.log:464]
+103.96s queued 1797357358407579106-4 -756.7038890961525
+[verify.long.log:1164]
+queue/1797357358407579106-4 {'worker': 4, 'estimate': -756.7038890961525} {'valid': True, 'level': 'A', 'milestone': 'L3', 'score': 56.7205, 'energy': -231.47852302010102, 'ec_mEh': -756.7038891010327, 'ndet': 1000000, 'records_version': '82bc51408edb', 'message': 'valid; E = -231.4785230201 Eh, Ec = -756.703889 mEh with 1000000 determinants (3.004e+08 connected pairs, work 5.45e+08); 28.5 s; using built-in records', 'pairs': 300406023.0, 'work': 544951249.0}
+
+=== 2026-12-15T17:56:30.914531618Z ===
+[4.coupled.log:584]
+135.85s n 1000000 Ec -756.704047528849 mEh Davidson 6 res 5.42e-11
+[4.coupled.log:585]
+136.89s queued 1797357390914531618-4 -756.7040475288494
+[verify.long.log:1165]
+queue/1797357390914531618-4 {'worker': 4, 'estimate': -756.7040475288494} {'valid': True, 'level': 'A', 'milestone': 'L3', 'score': 56.7216, 'energy': -231.4785231785284, 'ec_mEh': -756.7040475284159, 'ndet': 1000000, 'records_version': '82bc51408edb', 'message': 'valid; E = -231.4785231785 Eh, Ec = -756.704048 mEh with 1000000 determinants (3.005e+08 connected pairs, work 5.45e+08); 29.0 s; using built-in records', 'pairs': 300455563.0, 'work': 545031268.0}
+[5.frontier.log:1]
+2.62s graph 1000000 pairs 300365455
+[5.frontier.log:2]
+2.96s n 1000000 Ec -756.703779133269 mEh Davidson 4 res 9.23e-11
+[5.frontier.log:3]
+min singular 0.6800137184162963 match 0.9999996092941137 shift 1.4349033090150785
+[5.frontier.log:4]
+3.45s n 1000000 Ec -756.442410623790 mEh Davidson 20 res 8.24e-10
+[5.frontier.log:43]
+15.24s OO 0 step 0.4 gain 0.002528092 mEh ov norm 0.05454080918180051
+
+=== 2026-12-15T17:57:13.010322735Z ===
+[5.frontier.log:151]
+36.71s n 1000000 Ec -756.718266040604 mEh Davidson 5 res 9.37e-11
+[5.frontier.log:152]
+37.16s queued 1797357433010322735-5 -756.7182660406041
+[verify.long.log:1166]
+queue/1797357433010322735-5 {'worker': 5, 'estimate': -756.7182660406041} {'valid': True, 'level': 'A', 'milestone': 'L3', 'score': 56.82, 'energy': -231.4785373970357, 'ec_mEh': -756.7182660357048, 'ndet': 1000000, 'records_version': '82bc51408edb', 'message': 'valid; E = -231.4785373970 Eh, Ec = -756.718266 mEh with 1000000 determinants (3.014e+08 connected pairs, work 5.464e+08); 27.1 s; using built-in records', 'pairs': 301355023.0, 'work': 546414535.0}
+
+=== 2026-12-15T17:57:37.226003509Z ===
+[5.frontier.log:264]
+60.92s n 1000000 Ec -756.719909793429 mEh Davidson 5 res 6.19e-11
+[5.frontier.log:265]
+61.11s queued 1797357457226003509-5 -756.7199097934285
+[verify.long.log:1167]
+queue/1797357457226003509-5 {'worker': 5, 'estimate': -756.7199097934285} {'valid': True, 'level': 'A', 'milestone': 'L3', 'score': 56.8314, 'energy': -231.47853904079085, 'ec_mEh': -756.7199097908599, 'ndet': 1000000, 'records_version': '82bc51408edb', 'message': 'valid; E = -231.4785390408 Eh, Ec = -756.719910 mEh with 1000000 determinants (3.013e+08 connected pairs, work 5.464e+08); 27.1 s; using built-in records', 'pairs': 301329319.0, 'work': 546414467.0}
+
+=== 2026-12-15T17:58:01.488392041Z ===
+[5.frontier.log:374]
+85.20s n 1000000 Ec -756.720773594900 mEh Davidson 5 res 9.72e-11
+[5.frontier.log:375]
+85.64s queued 1797357481488392041-5 -756.7207735949003
+[verify.long.log:1168]
+queue/1797357481488392041-5 {'worker': 5, 'estimate': -756.7207735949003} {'valid': True, 'level': 'A', 'milestone': 'L3', 'score': 56.8374, 'energy': -231.47853990458972, 'ec_mEh': -756.7207735897341, 'ndet': 1000000, 'records_version': '82bc51408edb', 'message': 'valid; E = -231.4785399046 Eh, Ec = -756.720774 mEh with 1000000 determinants (3.012e+08 connected pairs, work 5.462e+08); 28.4 s; using built-in records', 'pairs': 301212954.0, 'work': 546239928.0}
+
+=== 2026-12-15T17:58:38.452830444Z ===
+[5.frontier.log:534]
+122.16s n 1000000 Ec -756.721331767505 mEh Davidson 5 res 8.87e-11
+[5.frontier.log:535]
+122.54s queued 1797357518452830444-5 -756.7213317675055
+[verify.long.log:1169]
+queue/1797357518452830444-5 {'worker': 5, 'estimate': -756.7213317675055} {'valid': True, 'level': 'A', 'milestone': 'L3', 'score': 56.8413, 'energy': -231.4785404627613, 'ec_mEh': -756.7213317612982, 'ndet': 1000000, 'records_version': '82bc51408edb', 'message': 'valid; E = -231.4785404628 Eh, Ec = -756.721332 mEh with 1000000 determinants (3.012e+08 connected pairs, work 5.462e+08); 27.5 s; using built-in records', 'pairs': 301226656.0, 'work': 546244118.0}
+
+=== 2026-12-15T17:58:57.529077266Z ===
+[5.frontier.log:621]
+141.24s n 1000000 Ec -756.721505486953 mEh Davidson 5 res 6.98e-11
+[5.frontier.log:622]
+141.71s queued 1797357537529077266-5 -756.721505486953
+[verify.long.log:1170]
+queue/1797357537529077266-5 {'worker': 5, 'estimate': -756.721505486953} {'valid': True, 'level': 'A', 'milestone': 'L3', 'score': 56.8425, 'energy': -231.47854063648316, 'ec_mEh': -756.7215054831706, 'ndet': 1000000, 'records_version': '82bc51408edb', 'message': 'valid; E = -231.4785406365 Eh, Ec = -756.721505 mEh with 1000000 determinants (3.013e+08 connected pairs, work 5.464e+08); 28.2 s; using built-in records', 'pairs': 301316055.0, 'work': 546375596.0}
+
+=== 2026-12-15T17:59:32.126500368Z ===
+[5.frontier.log:784]
+175.81s n 1000000 Ec -756.721806929194 mEh Davidson 6 res 5.58e-11
+[5.frontier.log:785]
+176.11s queued 1797357572126500368-5 -756.7218069291936
+[verify.long.log:1171]
+queue/1797357572126500368-5 {'worker': 5, 'estimate': -756.7218069291936} {'valid': True, 'level': 'A', 'milestone': 'L3', 'score': 56.8445, 'energy': -231.47854093792532, 'ec_mEh': -756.7218069253272, 'ndet': 1000000, 'records_version': '82bc51408edb', 'message': 'valid; E = -231.4785409379 Eh, Ec = -756.721807 mEh with 1000000 determinants (3.013e+08 connected pairs, work 5.464e+08); 27.1 s; using built-in records', 'pairs': 301349365.0, 'work': 546430395.0}
+
+=== 2026-12-15T18:00:02.227194246Z ===
+[5.frontier.log:916]
+205.94s OO 0 step 0.16000000000000003 gain 1.547524e-07 mEh ov norm 0.054555747344884865
+[5.frontier.log:917]
+206.14s queued 1797357602227194246-5 -756.7220078958255
+[verify.long.log:1172]
+queue/1797357602227194246-5 {'worker': 5, 'estimate': -756.7220078958255} {'valid': True, 'level': 'A', 'milestone': 'L3', 'score': 56.8459, 'energy': -231.47854113889107, 'ec_mEh': -756.722007891085, 'ndet': 1000000, 'records_version': '82bc51408edb', 'message': 'valid; E = -231.4785411389 Eh, Ec = -756.722008 mEh with 1000000 determinants (3.014e+08 connected pairs, work 5.464e+08); 28.2 s; using built-in records', 'pairs': 301366573.0, 'work': 546446269.0}
+
+=== 2026-12-15T18:00:32.473929247Z ===
+[5.frontier.log:1045]
+236.18s OO 11 step 0.4 gain 9.710788e-08 mEh ov norm 0.054556377197397435
+[5.frontier.log:1046]
+236.43s queued 1797357632473929247-5 -756.7220962101421
+[verify.long.log:1173]
+queue/1797357632473929247-5 {'worker': 5, 'estimate': -756.7220962101421} {'valid': True, 'level': 'A', 'milestone': 'L3', 'score': 56.8465, 'energy': -231.47854122720864, 'ec_mEh': -756.722096208648, 'ndet': 1000000, 'records_version': '82bc51408edb', 'message': 'valid; E = -231.4785412272 Eh, Ec = -756.722096 mEh with 1000000 determinants (3.014e+08 connected pairs, work 5.465e+08); 27.0 s; using built-in records', 'pairs': 301388323.0, 'work': 546485883.0}
+[4.frontier.log:1]
+1.56s graph 1000000 pairs 301355023
+[4.frontier.log:2]
+1.83s n 1000000 Ec -756.718266040604 mEh Davidson 1 res 9.37e-11
+[4.frontier.log:3]
+1.83s frontier 0 -756.7182660406038
+[4.frontier.log:8]
+5.01s transfer 520 2.1358416146810555e-05
+
+=== 2026-12-15T18:00:57.967269940Z ===
+[4.frontier.log:848]
+171.71s n 1000000 Ec -756.722182237184 mEh Davidson 6 res 5.83e-11
+[4.frontier.log:849]
+172.00s queued 1797357657967269940-4 -756.7221822371837
+[verify.long.log:1174]
+queue/1797357657967269940-4 {'worker': 4, 'estimate': -756.7221822371837} {'valid': True, 'level': 'A', 'milestone': 'L3', 'score': 56.8471, 'energy': -231.47854131323973, 'ec_mEh': -756.7221822397414, 'ndet': 1000000, 'records_version': '82bc51408edb', 'message': 'valid; E = -231.4785413132 Eh, Ec = -756.722182 mEh with 1000000 determinants (3.014e+08 connected pairs, work 5.464e+08); 26.9 s; using built-in records', 'pairs': 301384170.0, 'work': 546448641.0}
+
+=== 2026-12-15T18:02:51.391517654Z ===
+[5.frontier.log:1672]
+375.10s n 1000000 Ec -756.722670522133 mEh Davidson 5 res 7.34e-11
+[5.frontier.log:1673]
+375.28s queued 1797357771391517654-5 -756.7226705221334
+[verify.long.log:1178]
+queue/1797357771391517654-5 {'worker': 5, 'estimate': -756.7226705221334} {'valid': True, 'level': 'A', 'milestone': 'L3', 'score': 56.8505, 'energy': -231.47854180151933, 'ec_mEh': -756.7226705193377, 'ndet': 1000000, 'records_version': '82bc51408edb', 'message': 'valid; E = -231.4785418015 Eh, Ec = -756.722671 mEh with 1000000 determinants (3.015e+08 connected pairs, work 5.467e+08); 27.1 s; using built-in records', 'pairs': 301514776.0, 'work': 546672482.0}
+
+=== 2026-12-15T18:03:14.212282290Z ===
+[5.frontier.log:1770]
+397.91s OO 0 step 0.16000000000000003 gain 1.972187e-07 mEh ov norm 0.05455953382552059
+[5.frontier.log:1771]
+398.13s queued 1797357794212282290-5 -756.7226979504121
+[verify.long.log:1179]
+queue/1797357794212282290-5 {'worker': 5, 'estimate': -756.7226979504121} {'valid': True, 'level': 'A', 'milestone': 'L3', 'score': 56.8507, 'energy': -231.47854182895054, 'ec_mEh': -756.7226979505506, 'ndet': 1000000, 'records_version': '82bc51408edb', 'message': 'valid; E = -231.4785418290 Eh, Ec = -756.722698 mEh with 1000000 determinants (3.015e+08 connected pairs, work 5.467e+08); 27.1 s; using built-in records', 'pairs': 301516722.0, 'work': 546675501.0}
+
+=== 2026-12-15T18:03:22.224492107Z ===
+[5.frontier.log:1794]
+405.88s OO 0 step 0.06400000000000002 gain 1.778608e-07 mEh ov norm 0.05455955921410183
+[5.frontier.log:1795]
+406.23s queued 1797357802224492107-5 -756.7226981282735
+[verify.long.log:1180]
+queue/1797357802224492107-5 {'worker': 5, 'estimate': -756.7226981282735} {'valid': True, 'level': 'A', 'milestone': 'L3', 'score': 56.8507, 'energy': -231.47854182913488, 'ec_mEh': -756.7226981348938, 'ndet': 1000000, 'records_version': '82bc51408edb', 'message': 'valid; E = -231.4785418291 Eh, Ec = -756.722698 mEh with 1000000 determinants (3.015e+08 connected pairs, work 5.467e+08); 28.3 s; using built-in records', 'pairs': 301516722.0, 'work': 546675501.0}
+
+=== 2026-12-15T18:06:19.231528581Z ===
+[4.frontier.log:2251]
+492.98s OO 0 step 0.16000000000000003 gain 1.580069e-09 mEh ov norm 0.05456961226491484
+[4.frontier.log:2252]
+493.35s queued 1797357979231528581-4 -756.7228186575436
+[verify.long.log:1185]
+queue/1797357979231528581-4 {'worker': 4, 'estimate': -756.7228186575436} {'valid': True, 'level': 'A', 'milestone': 'L3', 'score': 56.8516, 'energy': -231.47854194965515, 'ec_mEh': -756.7228186551631, 'ndet': 1000000, 'records_version': '82bc51408edb', 'message': 'valid; E = -231.4785419497 Eh, Ec = -756.722819 mEh with 1000000 determinants (3.015e+08 connected pairs, work 5.467e+08); 27.0 s; using built-in records', 'pairs': 301526875.0, 'work': 546682812.0}
+
+=== 2026-12-15T18:10:04.281897445Z ===
+[4.frontier.log:3108]
+718.03s OO 4 step 0.4 gain 1.161626e-08 mEh ov norm 0.05456931698918233
+[4.frontier.log:3109]
+718.37s queued 1797358204281897445-4 -756.7228997743933
+[verify.long.log:1193]
+queue/1797358204281897445-4 {'worker': 4, 'estimate': -756.7228997743933} {'valid': True, 'level': 'A', 'milestone': 'L3', 'score': 56.8521, 'energy': -231.47854203077137, 'ec_mEh': -756.7228997713755, 'ndet': 1000000, 'records_version': '82bc51408edb', 'message': 'valid; E = -231.4785420308 Eh, Ec = -756.722900 mEh with 1000000 determinants (3.016e+08 connected pairs, work 5.467e+08); 28.3 s; using built-in records', 'pairs': 301564125.0, 'work': 546743552.0}
+
+=== 2026-12-15T18:14:40.545687924Z ===
+[4.frontier.log:4168]
+994.07s OO 0 step 0.4 gain 1.791522e-08 mEh ov norm 0.054569272434297225
+[4.frontier.log:4169]
+996.13s queued 1797358480545687924-4 -756.7229376200261
+[verify.long.log:1495]
+queue/1797358480545687924-4 {'worker': 4, 'estimate': -756.7229376200261} {'valid': True, 'level': 'A', 'milestone': 'L3', 'score': 56.8524, 'energy': -231.47854206861615, 'ec_mEh': -756.7229376161606, 'ndet': 1000000, 'records_version': '82bc51408edb', 'message': 'valid; E = -231.4785420686 Eh, Ec = -756.722938 mEh with 1000000 determinants (3.016e+08 connected pairs, work 5.468e+08); 33.5 s; using built-in records', 'pairs': 301571302.0, 'work': 546751860.0}
+
+=== 2026-12-15T18:15:21.545591545Z ===
+[4.frontier.log:4296]
+1035.22s n 1000000 Ec -756.722965078444 mEh Davidson 5 res 8.73e-11
+[4.frontier.log:4297]
+1035.90s queued 1797358521545591545-4 -756.7229650784438
+[verify.long.log:1486]
+queue/1797358521545591545-4 {'worker': 4, 'estimate': -756.7229650784438} {'valid': True, 'level': 'A', 'milestone': 'L3', 'score': 56.8526, 'energy': -231.4785420960774, 'ec_mEh': -756.7229650774152, 'ndet': 1000000, 'records_version': '82bc51408edb', 'message': 'valid; E = -231.4785420961 Eh, Ec = -756.722965 mEh with 1000000 determinants (3.016e+08 connected pairs, work 5.468e+08); 35.9 s; using built-in records', 'pairs': 301573272.0, 'work': 546755367.0}
+
+=== 2026-12-15T18:15:56.714257169Z ===
+[4.frontier.log:4439]
+1070.44s n 1000000 Ec -756.722972673095 mEh Davidson 5 res 4.69e-11
+[4.frontier.log:4440]
+1070.75s queued 1797358556714257169-4 -756.7229726730953
+[verify.long.log:1202]
+queue/1797358556714257169-4 {'worker': 4, 'estimate': -756.7229726730953} {'valid': True, 'level': 'A', 'milestone': 'L3', 'score': 56.8526, 'energy': -231.4785421036741, 'ec_mEh': -756.7229726741118, 'ndet': 1000000, 'records_version': '82bc51408edb', 'message': 'valid; E = -231.4785421037 Eh, Ec = -756.722973 mEh with 1000000 determinants (3.016e+08 connected pairs, work 5.468e+08); 31.7 s; using built-in records', 'pairs': 301574841.0, 'work': 546757893.0}
+
+=== 2026-12-15T18:16:37.498434862Z ===
+[4.frontier.log:4594]
+1111.24s OO 0 step 0.16000000000000003 gain 9.7651e-08 mEh ov norm 0.05457042864815615
+[4.frontier.log:4595]
+1111.55s queued 1797358597498434862-4 -756.7229753847079
+[verify.long.log:1473]
+queue/1797358597498434862-4 {'worker': 4, 'estimate': -756.7229753847079} {'valid': True, 'level': 'A', 'milestone': 'L3', 'score': 56.8526, 'energy': -231.4785421063865, 'ec_mEh': -756.7229753865092, 'ndet': 1000000, 'records_version': '82bc51408edb', 'message': 'valid; E = -231.4785421064 Eh, Ec = -756.722975 mEh with 1000000 determinants (3.016e+08 connected pairs, work 5.468e+08); 37.1 s; using built-in records', 'pairs': 301581128.0, 'work': 546767312.0}
+
+=== 2026-12-15T18:17:13.003372865Z ===
+[4.frontier.log:4727]
+1146.75s OO 0 step 0.06400000000000002 gain 3.163036e-08 mEh ov norm 0.05457061455981591
+[4.frontier.log:4728]
+1147.04s queued 1797358633003372865-4 -756.72297574991
+[verify.long.log:1379]
+queue/1797358633003372865-4 {'worker': 4, 'estimate': -756.72297574991} {'valid': True, 'level': 'A', 'milestone': 'L3', 'score': 56.8526, 'energy': -231.47854210674828, 'ec_mEh': -756.7229757482892, 'ndet': 1000000, 'records_version': '82bc51408edb', 'message': 'valid; E = -231.4785421067 Eh, Ec = -756.722976 mEh with 1000000 determinants (3.016e+08 connected pairs, work 5.468e+08); 26.1 s; using built-in records', 'pairs': 301581585.0, 'work': 546767856.0}
+
+=== 2026-12-15T18:17:26.682595394Z ===
+[4.frontier.log:4774]
+1160.43s OO 0 step 0.16000000000000003 gain 2.909561e-09 mEh ov norm 0.0545706621843224
+[4.frontier.log:4775]
+1160.84s queued 1797358646682595394-4 -756.7229760156431
+[verify.long.log:1367]
+queue/1797358646682595394-4 {'worker': 4, 'estimate': -756.7229760156431} {'valid': True, 'level': 'A', 'milestone': 'L3', 'score': 56.8526, 'energy': -231.47854210701524, 'ec_mEh': -756.7229760152543, 'ndet': 1000000, 'records_version': '82bc51408edb', 'message': 'valid; E = -231.4785421070 Eh, Ec = -756.722976 mEh with 1000000 determinants (3.016e+08 connected pairs, work 5.468e+08); 26.6 s; using built-in records', 'pairs': 301582542.0, 'work': 546768726.0}
+
+=== 2026-12-15T18:17:32.352162705Z ===
+[4.frontier.log:4793]
+1166.10s n 1000000 Ec -756.722976015643 mEh Davidson 5 res 5.21e-11
+[4.frontier.log:4794]
+1166.50s queued 1797358652352162705-4 -756.7229760156432
+[verify.long.log:1205]
+queue/1797358652352162705-4 {'worker': 4, 'estimate': -756.7229760156432} {'valid': True, 'level': 'A', 'milestone': 'L3', 'score': 56.8526, 'energy': -231.478542107014, 'ec_mEh': -756.7229760140037, 'ndet': 1000000, 'records_version': '82bc51408edb', 'message': 'valid; E = -231.4785421070 Eh, Ec = -756.722976 mEh with 1000000 determinants (3.016e+08 connected pairs, work 5.468e+08); 30.2 s; using built-in records', 'pairs': 301582542.0, 'work': 546768726.0}
+
+=== 2026-12-15T18:17:47.301668773Z ===
+[4.frontier.log:4850]
+1181.05s n 1000000 Ec -756.722976041926 mEh Davidson 5 res 7.49e-11
+[4.frontier.log:4851]
+1181.65s queued 1797358667301668773-4 -756.7229760419258
+[verify.long.log:1359]
+queue/1797358667301668773-4 {'worker': 4, 'estimate': -756.7229760419258} {'valid': True, 'level': 'A', 'milestone': 'L3', 'score': 56.8526, 'energy': -231.4785421070449, 'ec_mEh': -756.7229760448981, 'ndet': 1000000, 'records_version': '82bc51408edb', 'message': 'valid; E = -231.4785421070 Eh, Ec = -756.722976 mEh with 1000000 determinants (3.016e+08 connected pairs, work 5.468e+08); 26.6 s; using built-in records', 'pairs': 301583143.0, 'work': 546772140.0}
+
+=== 2026-12-15T18:18:33.731161768Z ===
+[4.frontier.log:5022]
+1227.48s OO 2 step 0.4 gain 1.034328e-08 mEh ov norm 0.05457130651828555
+[4.frontier.log:5023]
+1227.81s queued 1797358713731161768-4 -756.7229863428331
+[verify.long.log:1207]
+queue/1797358713731161768-4 {'worker': 4, 'estimate': -756.7229863428331} {'valid': True, 'level': 'A', 'milestone': 'L3', 'score': 56.8527, 'energy': -231.47854211734239, 'ec_mEh': -756.7229863423961, 'ndet': 1000000, 'records_version': '82bc51408edb', 'message': 'valid; E = -231.4785421173 Eh, Ec = -756.722986 mEh with 1000000 determinants (3.016e+08 connected pairs, work 5.468e+08); 31.3 s; using built-in records', 'pairs': 301592014.0, 'work': 546786550.0}
+
+=== 2026-12-15T18:18:53.105855444Z ===
+[4.frontier.log:5098]
+1246.85s OO 0 step 0.16000000000000003 gain 9.471213e-08 mEh ov norm 0.05457165812007851
+[4.frontier.log:5099]
+1247.07s queued 1797358733105855444-4 -756.7229957131407
+[verify.long.log:1216]
+queue/1797358733105855444-4 {'worker': 4, 'estimate': -756.7229957131407} {'valid': True, 'level': 'A', 'milestone': 'L3', 'score': 56.8528, 'energy': -231.47854212670893, 'ec_mEh': -756.722995708941, 'ndet': 1000000, 'records_version': '82bc51408edb', 'message': 'valid; E = -231.4785421267 Eh, Ec = -756.722996 mEh with 1000000 determinants (3.016e+08 connected pairs, work 5.468e+08); 33.9 s; using built-in records', 'pairs': 301604418.0, 'work': 546805073.0}
+
+=== Failed first deep launch; corrected restart ===
+[5.deep.log:1]
+2.54s graph 1000000 pairs 301582542
+[5.deep.log:2]
+2.85s n 1000000 Ec -756.722976015643 mEh Davidson 1 res 5.21e-11
+[5.deep.log:46]
+OSError: could not get source code
+[5.screen.log:2]
+5.25s n 1000000 Ec -756.722976015643 mEh Davidson 1 res 5.21e-11
+[5.screen.log:37]
+8.47s shards 8 per shard 31109227 cut 7e-06
+[5.screen.log:39]
+22.29s top 10k ranks [0, 0, 241, 1233, 7688, 165, 661, 0, 12]
+[5.screen.log:40]
+22.69s graph 1650000 pairs 508663935
+
+=== 2026-12-15T18:18:58.122091187Z ===
+[5.screen.log:80]
+28.97s n 1000000 Ec -756.723961111986 mEh Davidson 5 res 5.48e-11
+[5.screen.log:81]
+29.41s queued 1797358738122091187-5 -756.723961111986
+[verify.long.log:1208]
+queue/1797358738122091187-5 {'worker': 5, 'estimate': -756.723961111986} {'valid': True, 'level': 'A', 'milestone': 'L3', 'score': 56.8595, 'energy': -231.47854309211226, 'ec_mEh': -756.7239611122716, 'ndet': 1000000, 'records_version': '82bc51408edb', 'message': 'valid; E = -231.4785430921 Eh, Ec = -756.723961 mEh with 1000000 determinants (3.018e+08 connected pairs, work 5.472e+08); 31.5 s; using built-in records', 'pairs': 301776426.0, 'work': 547154967.0}
+
+=== 2026-12-15T18:19:11.907452442Z ===
+[5.screen.log:141]
+42.85s OO 14 step 0.4 gain 7.547329e-08 mEh ov norm 0.054551530997349426
+[5.screen.log:142]
+43.06s queued 1797358751907452442-5 -756.7240637794324
+[verify.long.log:1209]
+queue/1797358751907452442-5 {'worker': 5, 'estimate': -756.7240637794324} {'valid': True, 'level': 'A', 'milestone': 'L3', 'score': 56.8602, 'energy': -231.4785431947819, 'ec_mEh': -756.7240637819168, 'ndet': 1000000, 'records_version': '82bc51408edb', 'message': 'valid; E = -231.4785431948 Eh, Ec = -756.724064 mEh with 1000000 determinants (3.018e+08 connected pairs, work 5.472e+08); 31.5 s; using built-in records', 'pairs': 301776426.0, 'work': 547154967.0}
+
+=== 2026-12-15T18:20:10.309343894Z ===
+[5.screen.log:172]
+101.25s n 1000000 Ec -756.724133504481 mEh Davidson 5 res 5.27e-11
+[5.screen.log:173]
+101.46s queued 1797358810309343894-5 -756.724133504481
+[verify.long.log:1210]
+queue/1797358810309343894-5 {'worker': 5, 'estimate': -756.724133504481} {'valid': True, 'level': 'A', 'milestone': 'L3', 'score': 56.8607, 'energy': -231.4785432645089, 'ec_mEh': -756.7241335088966, 'ndet': 1000000, 'records_version': '82bc51408edb', 'message': 'valid; E = -231.4785432645 Eh, Ec = -756.724134 mEh with 1000000 determinants (3.019e+08 connected pairs, work 5.474e+08); 29.9 s; using built-in records', 'pairs': 301880231.0, 'work': 547351862.0}
+
+=== 2026-12-15T18:20:21.823411771Z ===
+[5.screen.log:224]
+112.76s OO 12 step 0.4 gain 1.593184e-07 mEh ov norm 0.0545201838233612
+[5.screen.log:225]
+112.95s queued 1797358821823411771-5 -756.7242144612006
+[verify.long.log:1214]
+queue/1797358821823411771-5 {'worker': 5, 'estimate': -756.7242144612006} {'valid': True, 'level': 'A', 'milestone': 'L3', 'score': 56.8612, 'energy': -231.47854334546284, 'ec_mEh': -756.7242144628494, 'ndet': 1000000, 'records_version': '82bc51408edb', 'message': 'valid; E = -231.4785433455 Eh, Ec = -756.724214 mEh with 1000000 determinants (3.019e+08 connected pairs, work 5.474e+08); 30.3 s; using built-in records', 'pairs': 301880231.0, 'work': 547351862.0}
+
+=== 2026-12-15T18:20:35.878095741Z ===
+[5.screen.log:255]
+126.82s n 1000000 Ec -756.724224598056 mEh Davidson 5 res 7.73e-11
+[5.screen.log:256]
+126.98s queued 1797358835878095741-5 -756.7242245980561
+[verify.long.log:1211]
+queue/1797358835878095741-5 {'worker': 5, 'estimate': -756.7242245980561} {'valid': True, 'level': 'A', 'milestone': 'L3', 'score': 56.8613, 'energy': -231.478543355593, 'ec_mEh': -756.7242245930004, 'ndet': 1000000, 'records_version': '82bc51408edb', 'message': 'valid; E = -231.4785433556 Eh, Ec = -756.724225 mEh with 1000000 determinants (3.019e+08 connected pairs, work 5.473e+08); 31.8 s; using built-in records', 'pairs': 301883003.0, 'work': 547348138.0}
+
+=== 2026-12-15T18:20:44.497918642Z ===
+[5.screen.log:293]
+135.26s OO 8 step 0.4 gain 1.83483e-07 mEh ov norm 0.05451467955433961
+[5.screen.log:294]
+135.68s queued 1797358844497918642-5 -756.7242300175332
+[verify.long.log:1212]
+queue/1797358844497918642-5 {'worker': 5, 'estimate': -756.7242300175332} {'valid': True, 'level': 'A', 'milestone': 'L3', 'score': 56.8613, 'energy': -231.47854336101932, 'ec_mEh': -756.72423001933, 'ndet': 1000000, 'records_version': '82bc51408edb', 'message': 'valid; E = -231.4785433610 Eh, Ec = -756.724230 mEh with 1000000 determinants (3.019e+08 connected pairs, work 5.473e+08); 32.5 s; using built-in records', 'pairs': 301883003.0, 'work': 547348138.0}
+[4.shell.log:2]
+1.86s n 1000000 Ec -756.724063779432 mEh Davidson 1 res 7.48e-11
+[4.shell.log:37]
+4.23s S2 0.004978769958157436
+[4.shell.log:40]
+4.38s cumulative partners 2 2853790
+[4.shell.log:41]
+5.83s partners best [2.0459528821128067e-08, 2.0448373314058183e-08, 2.025775084633883e-08, 2.0249846372487033e-08, 1.969177593787093e-08] above 1.9e-8 31
+
+=== 2026-12-15T18:21:28.871210100Z ===
+[4.shell.log:222]
+55.69s OO 12 step 0.4 gain 1.131534e-07 mEh ov norm 0.054514046980053694
+[4.shell.log:223]
+55.92s queued 1797358888871210100-4 -756.7242590684916
+[verify.long.log:1213]
+queue/1797358888871210100-4 {'worker': 4, 'estimate': -756.7242590684916} {'valid': True, 'level': 'A', 'milestone': 'L3', 'score': 56.8615, 'energy': -231.47854339007105, 'ec_mEh': -756.7242590710634, 'ndet': 1000000, 'records_version': '82bc51408edb', 'message': 'valid; E = -231.4785433901 Eh, Ec = -756.724259 mEh with 1000000 determinants (3.018e+08 connected pairs, work 5.473e+08); 30.6 s; using built-in records', 'pairs': 301845000.0, 'work': 547286790.0}
+[5.screen.log:295]
+137.64s shards 64 per shard 17273505 cut 2.5e-06
+
+=== 2026-12-15T18:22:48.531262641Z ===
+[4.shell.log:499]
+135.35s n 1000000 Ec -756.724274610315 mEh Davidson 5 res 6.13e-11
+[4.shell.log:500]
+135.74s queued 1797358968531262641-4 -756.7242746103146
+[verify.long.log:1215]
+queue/1797358968531262641-4 {'worker': 4, 'estimate': -756.7242746103146} {'valid': True, 'level': 'A', 'milestone': 'L3', 'score': 56.8616, 'energy': -231.47854340560554, 'ec_mEh': -756.7242746055456, 'ndet': 1000000, 'records_version': '82bc51408edb', 'message': 'valid; E = -231.4785434056 Eh, Ec = -756.724275 mEh with 1000000 determinants (3.018e+08 connected pairs, work 5.472e+08); 33.7 s; using built-in records', 'pairs': 301803940.0, 'work': 547222559.0}
+[4.orbit.log:2]
+1.68s n 1000000 Ec -756.724259068492 mEh Davidson 1 res 8.41e-11
+[4.orbit.log:4]
+1.99s mirror 0.9999999993978478 30 D3 overlaps [np.float64(1.0), np.float64(0.99999628), np.float64(0.99999628), np.float64(0.99999608), np.float64(0.99999665), np.float64(0.99999651)]
+[4.orbit.log:161]
+50.62s graph 1650000 pairs 508442927
+
+=== 2026-12-15T18:23:50.949941894Z ===
+[4.orbit.log:201]
+56.74s n 1000000 Ec -756.724333315616 mEh Davidson 6 res 4.81e-11
+[4.orbit.log:202]
+56.96s queued 1797359030949941894-4 -756.7243333156157
+[verify.long.log:1217]
+queue/1797359030949941894-4 {'worker': 4, 'estimate': -756.7243333156157} {'valid': True, 'level': 'A', 'milestone': 'L3', 'score': 56.862, 'energy': -231.47854346432234, 'ec_mEh': -756.724333322353, 'ndet': 1000000, 'records_version': '82bc51408edb', 'message': 'valid; E = -231.4785434643 Eh, Ec = -756.724333 mEh with 1000000 determinants (3.018e+08 connected pairs, work 5.473e+08); 34.2 s; using built-in records', 'pairs': 301838392.0, 'work': 547308921.0}
+
+=== 2026-12-15T18:27:43.990881657Z ===
+[4.orbit.log:846]
+289.78s n 1000000 Ec -756.724764133884 mEh Davidson 5 res 6.69e-11
+[4.orbit.log:847]
+290.03s queued 1797359263990881657-4 -756.7247641338844
+[verify.long.log:1225]
+queue/1797359263990881657-4 {'worker': 4, 'estimate': -756.7247641338844} {'valid': True, 'level': 'A', 'milestone': 'L3', 'score': 56.865, 'energy': -231.47854389513637, 'ec_mEh': -756.7247641363792, 'ndet': 1000000, 'records_version': '82bc51408edb', 'message': 'valid; E = -231.4785438951 Eh, Ec = -756.724764 mEh with 1000000 determinants (3.018e+08 connected pairs, work 5.473e+08); 37.6 s; using built-in records', 'pairs': 301849523.0, 'work': 547326490.0}
+
+=== 2026-12-15T18:36:28.557870016Z ===
+[4.orbit.log:2141]
+814.35s OO 0 step 0.16000000000000003 gain 4.790501e-09 mEh ov norm 0.05448645503142273
+[4.orbit.log:2142]
+814.56s queued 1797359788557870016-4 -756.7247644789946
+[verify.long.log:1238]
+queue/1797359788557870016-4 {'worker': 4, 'estimate': -756.7247644789946} {'valid': True, 'level': 'A', 'milestone': 'L3', 'score': 56.865, 'energy': -231.47854389547703, 'ec_mEh': -756.7247644770418, 'ndet': 1000000, 'records_version': '82bc51408edb', 'message': 'valid; E = -231.4785438955 Eh, Ec = -756.724764 mEh with 1000000 determinants (3.019e+08 connected pairs, work 5.473e+08); 33.1 s; using built-in records', 'pairs': 301850737.0, 'work': 547328980.0}
+
+=== 2026-12-15T18:42:01.814976527Z ===
+[4.orbit.log:3075]
+1147.60s OO 9 step 0.4 gain 2.021983e-08 mEh ov norm 0.054478763712823605
+[4.orbit.log:3076]
+1147.80s queued 1797360121814976527-4 -756.7252698533966
+[verify.long.log:1247]
+queue/1797360121814976527-4 {'worker': 4, 'estimate': -756.7252698533966} {'valid': True, 'level': 'A', 'milestone': 'L3', 'score': 56.8685, 'energy': -231.47854440085715, 'ec_mEh': -756.7252698571565, 'ndet': 1000000, 'records_version': '82bc51408edb', 'message': 'valid; E = -231.4785444009 Eh, Ec = -756.725270 mEh with 1000000 determinants (3.018e+08 connected pairs, work 5.472e+08); 33.6 s; using built-in records', 'pairs': 301798975.0, 'work': 547224815.0}
+
+=== 2026-12-15T18:48:03.185641468Z ===
+[4.orbit.log:4104]
+1508.98s OO 9 step 0.4 gain 3.666245e-08 mEh ov norm 0.05447619831258019
+[4.orbit.log:4105]
+1509.16s queued 1797360483185641468-4 -756.7253770524858
+[verify.long.log:1258]
+queue/1797360483185641468-4 {'worker': 4, 'estimate': -756.7253770524858} {'valid': True, 'level': 'A', 'milestone': 'L3', 'score': 56.8693, 'energy': -231.47854450804977, 'ec_mEh': -756.7253770497757, 'ndet': 1000000, 'records_version': '82bc51408edb', 'message': 'valid; E = -231.4785445080 Eh, Ec = -756.725377 mEh with 1000000 determinants (3.018e+08 connected pairs, work 5.472e+08); 32.0 s; using built-in records', 'pairs': 301819916.0, 'work': 547245263.0}
+
+=== 2026-12-15T18:52:53.495766824Z ===
+[4.orbit.log:4999]
+1799.29s OO 5 step 0.4 gain 1.618359e-07 mEh ov norm 0.054474320914281955
+[4.orbit.log:5000]
+1799.49s queued 1797360773495766824-4 -756.7255951890226
+[verify.long.log:1267]
+queue/1797360773495766824-4 {'worker': 4, 'estimate': -756.7255951890226} {'valid': True, 'level': 'A', 'milestone': 'L3', 'score': 56.8708, 'energy': -231.47854472619136, 'ec_mEh': -756.7255951913694, 'ndet': 1000000, 'records_version': '82bc51408edb', 'message': 'valid; E = -231.4785447262 Eh, Ec = -756.725595 mEh with 1000000 determinants (3.018e+08 connected pairs, work 5.473e+08); 30.5 s; using built-in records', 'pairs': 301831133.0, 'work': 547265644.0}
+
+=== 2026-12-15T18:58:42.245445648Z ===
+[4.orbit.log:5992]
+2148.04s n 1000000 Ec -756.725820153246 mEh Davidson 5 res 9.78e-11
+[4.orbit.log:5993]
+2148.28s queued 1797361122245445648-4 -756.7258201532464
+[verify.long.log:1279]
+queue/1797361122245445648-4 {'worker': 4, 'estimate': -756.7258201532464} {'valid': True, 'level': 'A', 'milestone': 'L3', 'score': 56.8723, 'energy': -231.4785449511582, 'ec_mEh': -756.7258201582092, 'ndet': 1000000, 'records_version': '82bc51408edb', 'message': 'valid; E = -231.4785449512 Eh, Ec = -756.725820 mEh with 1000000 determinants (3.018e+08 connected pairs, work 5.472e+08); 28.5 s; using built-in records', 'pairs': 301791336.0, 'work': 547210477.0}
+
+=== 2026-12-15T19:03:21.027941751Z ===
+[4.orbit.log:6840]
+2426.82s OO 9 step 0.4 gain 4.938339e-08 mEh ov norm 0.054478751650481404
+[4.orbit.log:6841]
+2427.05s queued 1797361401027941751-4 -756.7259614736867
+[verify.long.log:1288]
+queue/1797361401027941751-4 {'worker': 4, 'estimate': -756.7259614736867} {'valid': True, 'level': 'A', 'milestone': 'L3', 'score': 56.8733, 'energy': -231.47854509247415, 'ec_mEh': -756.7259614741602, 'ndet': 1000000, 'records_version': '82bc51408edb', 'message': 'valid; E = -231.4785450925 Eh, Ec = -756.725961 mEh with 1000000 determinants (3.018e+08 connected pairs, work 5.472e+08); 26.3 s; using built-in records', 'pairs': 301810093.0, 'work': 547236049.0}
+
+=== 2026-12-15T19:07:17.258925433Z ===
+[4.orbit.log:7462]
+2663.05s OO 5 step 0.4 gain 4.76833e-08 mEh ov norm 0.054480117263262164
+[4.orbit.log:7463]
+2663.23s queued 1797361637258925433-4 -756.7260284448397
+[verify.long.log:1297]
+queue/1797361637258925433-4 {'worker': 4, 'estimate': -756.7260284448397} {'valid': True, 'level': 'A', 'milestone': 'L3', 'score': 56.8738, 'energy': -231.47854515944542, 'ec_mEh': -756.7260284454278, 'ndet': 1000000, 'records_version': '82bc51408edb', 'message': 'valid; E = -231.4785451594 Eh, Ec = -756.726028 mEh with 1000000 determinants (3.018e+08 connected pairs, work 5.473e+08); 26.3 s; using built-in records', 'pairs': 301835825.0, 'work': 547274541.0}
+
+=== 2026-12-15T19:12:41.299550679Z ===
+[4.orbit.log:8345]
+2987.09s n 1000000 Ec -756.726061530100 mEh Davidson 5 res 9.55e-11
+[4.orbit.log:8346]
+2987.28s queued 1797361961299550679-4 -756.7260615301
+[verify.long.log:1308]
+queue/1797361961299550679-4 {'worker': 4, 'estimate': -756.7260615301} {'valid': True, 'level': 'A', 'milestone': 'L3', 'score': 56.874, 'energy': -231.47854519253065, 'ec_mEh': -756.7260615306566, 'ndet': 1000000, 'records_version': '82bc51408edb', 'message': 'valid; E = -231.4785451925 Eh, Ec = -756.726062 mEh with 1000000 determinants (3.018e+08 connected pairs, work 5.473e+08); 26.2 s; using built-in records', 'pairs': 301831335.0, 'work': 547269877.0}
+
+=== 2026-12-15T19:13:52.788769139Z ===
+[4.orbit.log:8535]
+3038.36s shards 8 per shard 39045912 cut 6e-06
+[4.orbit.log:8537]
+3052.45s top 10k ranks [0, 0, 188, 1227, 7731, 170, 672, 0, 12]
+[4.orbit.log:8538]
+3052.83s graph 1650000 pairs 508250546
+[4.orbit.log:8559]
+3056.17s queued 1797362030210923616-4 -756.7260703341076
+[4.orbit.log:8560]
+3056.30s RDM error 5.4255488990406775e-12
+[4.orbit.log:8561]
+3056.67s n 1000000 Ec -756.726053175723 mEh Davidson 15 res 6.17e-11
+[4.orbit.log:8562]
+3057.02s n 1000000 Ec -756.726069332913 mEh Davidson 14 res 5.82e-11
+[4.orbit.log:8563]
+3057.37s n 1000000 Ec -756.726070871630 mEh Davidson 13 res 5.37e-11
+[4.orbit.log:8564]
+3057.37s OO 0 step 0.16000000000000003 gain 5.375221e-07 mEh ov norm 0.05448097010486119
+[4.orbit.log:8565]
+3057.51s RDM error -1.9817480989559044e-12
+[4.orbit.log:8566]
+3057.88s n 1000000 Ec -756.726066137638 mEh Davidson 15 res 5.90e-11
+[4.orbit.log:8567]
+3058.23s n 1000000 Ec -756.726070653809 mEh Davidson 14 res 5.64e-11
+[4.orbit.log:8568]
+3058.58s n 1000000 Ec -756.726071053005 mEh Davidson 13 res 5.11e-11
+[4.orbit.log:8569]
+3058.58s OO 1 step 0.16000000000000003 gain 1.813752e-07 mEh ov norm 0.05448100525252428
+[4.orbit.log:8570]
+3058.78s queued 1797362032788769139-4 -756.726071053005
+[verify.long.log:1311]
+queue/1797362032788769139-4 {'worker': 4, 'estimate': -756.726071053005} {'valid': True, 'level': 'A', 'milestone': 'L3', 'score': 56.8741, 'energy': -231.47854520205027, 'ec_mEh': -756.7260710502808, 'ndet': 1000000, 'records_version': '82bc51408edb', 'message': 'valid; E = -231.4785452021 Eh, Ec = -756.726071 mEh with 1000000 determinants (3.018e+08 connected pairs, work 5.473e+08); 26.8 s; using built-in records', 'pairs': 301832832.0, 'work': 547272853.0}

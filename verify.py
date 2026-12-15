@@ -14,7 +14,14 @@ ROOT = Path(__file__).resolve().parent
 STATE = 'submission/wavefunction.npz'
 OUTPUT = 'results/official_check_output.txt'
 VERDICT = 'results/verdict.json'
-REQUIRED = {STATE, OUTPUT, VERDICT, 'README.md', 'trace/README.md', 'verify.py'}
+STATE_SHA256 = '2da0d27a3a2d8d05ba8325da103a3c0f73dcdb97849874373d6ee1d368241660'
+REQUIRED = {STATE, OUTPUT, VERDICT, 'README.md', 'trace/README.md', 'verify.py',
+            'trace/solver_trace.jsonl', 'provenance/PROVENANCE.md',
+            'provenance/task_inputs.sha256', 'provenance/worker_and_verifier_logs.txt'}
+REQUIRED.update('src/' + name for name in (
+    'build.sh', 'engine.cu', 'solve.py', 'heal.py', 'couples.cu', 'frontier.py',
+    'deep.cu', 'deep.py', 'partners.cu', 'shell.py', 'orbit.py', 'preflight.py',
+    'calibration.py', 'calibration_verify.py', 'verify.py'))
 
 
 def require(condition, message):
@@ -28,6 +35,8 @@ def check_manifest():
         match = re.fullmatch(r'([0-9a-f]{64})  (.+)', line)
         require(match, 'malformed checksum line')
         expected, name = match.groups()
+        if name == STATE:
+            require(expected == STATE_SHA256, 'unexpected submission digest')
         path = ROOT / name
         require(name not in seen and not Path(name).is_absolute()
                 and '..' not in Path(name).parts and Path(name).as_posix() == name
@@ -38,7 +47,11 @@ def check_manifest():
             for block in iter(lambda: stream.read(1024 * 1024), b''):
                 digest.update(block)
         require(digest.hexdigest() == expected, 'checksum mismatch: ' + name)
-    missing = REQUIRED - seen
+    packaged = {path.relative_to(ROOT).as_posix()
+                for folder in ('src', 'provenance', 'results', 'submission', 'trace')
+                for path in (ROOT / folder).rglob('*')
+                if path.is_file() and '__pycache__' not in path.parts}
+    missing = (REQUIRED | packaged) - seen
     require(not missing, 'missing checksums: ' + ', '.join(sorted(missing)))
 
 
